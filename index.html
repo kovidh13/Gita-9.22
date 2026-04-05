@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+  />
+  <title>Bhagavad Gita 9.22</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      min-height: 100%;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      color: #f7f4ee;
+      background: #05070d;
+      overflow-x: hidden;
+    }
+
+    .page {
+      position: relative;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 18px;
+    }
+
+    .bg-video {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -3;
+    }
+
+    .overlay {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background:
+        linear-gradient(
+          to bottom,
+          rgba(4, 6, 14, 0.55),
+          rgba(4, 6, 14, 0.72)
+        ),
+        radial-gradient(
+          circle at center,
+          rgba(34, 58, 102, 0.18),
+          rgba(2, 3, 8, 0.72)
+        );
+    }
+
+    .card {
+      width: min(100%, 760px);
+      padding: 28px 20px;
+      border-radius: 24px;
+      background: rgba(8, 12, 24, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.28);
+      text-align: center;
+    }
+
+    .eyebrow {
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.72);
+      margin-bottom: 16px;
+    }
+
+    .verse {
+      font-size: clamp(1.55rem, 5.4vw, 2.3rem);
+      line-height: 1.7;
+      margin-bottom: 22px;
+      text-shadow: 0 0 14px rgba(255, 255, 255, 0.08);
+    }
+
+    .translation {
+      font-size: clamp(1rem, 3.9vw, 1.2rem);
+      line-height: 1.8;
+      color: rgba(245, 242, 235, 0.9);
+      margin-bottom: 18px;
+    }
+
+    .interpretation {
+      font-size: clamp(1.02rem, 4vw, 1.28rem);
+      line-height: 1.8;
+      font-style: italic;
+      color: #ffffff;
+      margin-bottom: 22px;
+    }
+
+    .divider {
+      width: 64px;
+      height: 1px;
+      background: rgba(255, 255, 255, 0.28);
+      margin: 0 auto 18px;
+    }
+
+    .reference {
+      font-size: 0.92rem;
+      letter-spacing: 0.08em;
+      color: rgba(255, 255, 255, 0.68);
+      text-transform: uppercase;
+    }
+
+    /* Slightly roomier on tablets/desktops */
+    @media (min-width: 768px) {
+      .page {
+        padding: 36px 24px;
+      }
+
+      .card {
+        padding: 42px 40px;
+      }
+    }
+
+    /* Better spacing for very small phones */
+    @media (max-width: 380px) {
+      .card {
+        padding: 22px 16px;
+        border-radius: 20px;
+      }
+
+      .verse {
+        line-height: 1.6;
+      }
+    }
+
+    /* Respect users who prefer reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      .bg-video {
+        display: none;
+      }
+
+      .overlay {
+        background:
+          linear-gradient(
+            to bottom,
+            rgba(6, 8, 18, 0.82),
+            rgba(6, 8, 18, 0.92)
+          ),
+          radial-gradient(
+            circle at center,
+            rgba(34, 58, 102, 0.16),
+            rgba(2, 3, 8, 0.92)
+          );
+      }
+    }
+  </style>
+</head>
+<body>
+  <video class="bg-video" autoplay muted loop playsinline>
+    <source src="shiva-bg.mp4" type="video/mp4" />
+  </video>
+
+  <div class="overlay"></div>
+
+  <main class="page">
+    <section class="card">
+      <div class="eyebrow">Bhagavad Gita</div>
+
+      <div class="verse">
+        अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते<br />
+        तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्॥
+      </div>
+
+      <div class="translation">
+        Those who worship Me with devotion, I take care of what they lack
+        and preserve what they have.
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="interpretation">
+        If you stay aligned and consistent,<br />
+        what’s meant for you will come,<br />
+        and what’s yours won’t be taken.
+      </div>
+
+      <div class="reference">Chapter 9, Verse 22</div>
+    </section>
+  </main>
+</body>
+</html>
